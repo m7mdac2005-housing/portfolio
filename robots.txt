@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://m7mdac2005-housing.github.io/portfolio/sitemap.xml
